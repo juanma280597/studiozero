@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { SiteFooter } from "@/components/SiteFooter";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -16,10 +17,9 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://studiozero.pages.de
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title:
-    "StudioZero | Optimizador y Conversor de Imágenes, Video, Audio y Quitar Fondo IA en el Navegador",
+  title: "StudioZero | Imágenes, video y audio gratis en el navegador",
   description:
-    "Convierte WebP, AVIF y HEIC a JPG/PNG, cambia el tamaño y escala a medidas personalizables, quita el fondo con IA y comprime clips de audio/video 100% gratis en tu navegador ($0 servidor).",
+    "Convierte WebP, AVIF y HEIC, cambia el tamaño, quita el fondo con IA y comprime audio o video. Gratis, en tu navegador y sin subir tus archivos.",
   keywords: [
     "convertir webp a jpg",
     "heic a jpg",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
       "Convierte WebP, AVIF y HEIC a JPG/PNG, quita fondos con IA y comprime video/audio gratis sin subir archivos a ningún servidor.",
     url: "/",
     siteName: "StudioZero",
-    locale: "es_ES",
+    locale: "es_MX",
     type: "website",
   },
   twitter: {
@@ -56,8 +56,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+    <html lang="es-MX" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body>
+        {children}
+        <SiteFooter />
+      </body>
     </html>
   );
 }
