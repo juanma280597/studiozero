@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: ToolPageProps): Promise<Metad
       description: tool.metaDescription,
       url: `/tools/${slug}`,
       siteName: "StudioZero",
-      locale: "es_ES",
+      locale: "es_MX",
       type: "website",
     },
     twitter: {

@@ -65,7 +65,7 @@ export default function NotFound() {
             </Link>
             <Link href="/api-plugins" className="nav-pill">
               <Webhook size={14} />
-              <span>API & Plugins B2B</span>
+              <span>API y plugins</span>
             </Link>
           </div>
         </div>
