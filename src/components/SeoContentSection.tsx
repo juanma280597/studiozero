@@ -212,7 +212,7 @@ export function SeoContentSection({ tool }: SeoContentSectionProps) {
               gap: "0.3rem",
             }}
           >
-            <span>¿Agencia o Tienda Shopify/WP? Ver API Batch por Webhook</span>
+            <span>API y plugins (en desarrollo)</span>
             <ArrowUpRight size={15} />
           </Link>
         </div>

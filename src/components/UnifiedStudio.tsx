@@ -571,16 +571,7 @@ export function UnifiedStudio({ initialSeoConfig }: UnifiedStudioProps) {
 
   return (
     <div>
-      {/* Top AdSense Leaderboard Slot */}
-      <div style={{ marginBottom: "1.15rem" }}>
-        <AdSlot
-          slotId="101-TOP-LEADERBOARD"
-          formatLabel="728×90 LEADERBOARD ADAPTABLE"
-          positionName="Cabecera del Estudio"
-          rationale="Alta visibilidad inicial al aterrizar desde búsquedas orgánicas ('convertir heic a jpg', 'quitar fondo ia')."
-          minHeight={76}
-        />
-      </div>
+      <AdSlot slotId="101-TOP-LEADERBOARD" />
 
       {/* Mode Switcher & Instant Demo Testing Bar */}
       <div className="mode-tabs-bar">
@@ -1964,14 +1955,7 @@ export function UnifiedStudio({ initialSeoConfig }: UnifiedStudioProps) {
             </div>
           )}
 
-          {/* Sidebar AdSense Slot (300x250 Medium Rectangle right next to controls) */}
-          <AdSlot
-            slotId="202-INSPECTOR-RECTANGLE"
-            formatLabel="300×250 MEDIUM RECTANGLE"
-            positionName="Panel de Ajustes en Tiempo Real"
-            rationale="Máximo RPM: el usuario permanece 45s-120s junto a este bloque mientras ajusta el slider de calidad, medidas en píxeles y compara el Antes/Después."
-            minHeight={135}
-          />
+          <AdSlot slotId="202-INSPECTOR-RECTANGLE" />
         </aside>
       </div>
     </div>

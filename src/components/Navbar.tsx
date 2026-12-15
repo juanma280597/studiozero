@@ -125,7 +125,7 @@ export function Navbar() {
             className={`nav-pill ${pathname === "/api-plugins" ? "active" : ""}`}
           >
             <Webhook size={15} />
-            <span>API & Plugins B2B</span>
+            <span>API y plugins</span>
           </Link>
         </nav>
 

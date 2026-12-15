@@ -22,6 +22,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    ...[
+      { path: "/acerca", priority: 0.4 },
+      { path: "/privacidad", priority: 0.4 },
+      { path: "/terminos", priority: 0.4 },
+      { path: "/contacto", priority: 0.4 },
+    ].map((page) => ({
+      url: `${baseUrl}${page.path}`,
+      lastModified: now,
+      changeFrequency: "yearly" as const,
+      priority: page.priority,
+    })),
     ...SEO_TOOLS.map((tool) => ({
       url: `${baseUrl}/tools/${tool.slug}`,
       lastModified: now,

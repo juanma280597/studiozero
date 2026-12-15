@@ -1,30 +1,14 @@
 import React from "react";
 import type { Metadata } from "next";
 import { ApiPluginsClient } from "@/components/ApiPluginsClient";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "API & Plugins B2B para Shopify y WordPress | StudioZero",
+export const metadata: Metadata = pageMetadata({
+  title: "API y plugins en desarrollo | StudioZero",
   description:
-    "Automatiza la optimización de catálogos e-commerce con Webhooks HMAC, Cloudflare Workers y plugins para Shopify y WooCommerce.",
-  alternates: {
-    canonical: "/api-plugins",
-  },
-  openGraph: {
-    title: "API & Plugins B2B para Shopify y WordPress | StudioZero",
-    description:
-      "Automatiza la optimización de catálogos e-commerce con Webhooks HMAC, Cloudflare Workers y plugins para Shopify y WooCommerce.",
-    url: "/api-plugins",
-    siteName: "StudioZero",
-    locale: "es_ES",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "API & Plugins B2B | StudioZero",
-    description:
-      "Plugins para Shopify y WordPress + Webhook Batch API sobre Cloudflare Workers.",
-  },
-};
+    "La app de Shopify, el plugin de WordPress y la API de StudioZero están en desarrollo y todavía no están disponibles. El estudio funciona en tu navegador.",
+  path: "/api-plugins",
+});
 
 export default function ApiPluginsPage() {
   return <ApiPluginsClient />;
